@@ -9,7 +9,7 @@ export default async function LoginPage() {
   if (user) redirect("/");
 
   return (
-    <main className="flex flex-1 items-center justify-center px-6 py-16">
+    <main className="flex min-h-dvh flex-1 items-center justify-center px-6 py-16">
       <div className="w-full max-w-sm">
         <p className="text-sm font-medium tracking-wide text-zinc-400">
           Financial Freedom
